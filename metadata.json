@@ -1,0 +1,8 @@
+
+{
+  "name": "FileConvert",
+  "description": "The All-in-One Tool to Convert and Resize Files. Fast, free, and secure online conversion for images, documents, and video-to-audio, processed entirely in your browser.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
